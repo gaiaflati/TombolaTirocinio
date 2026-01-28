@@ -1,0 +1,44 @@
+.container{
+    height: fit-content;
+    width: fit-content;
+    display: grid;
+    grid-template-columns: repeat(10, auto);
+    justify-items: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 13px;
+    margin-bottom: 4rem;
+    margin-right: 0;
+    background-color: #8a1111;
+}
+
+
+.card {
+    height: 50px;
+    width: 50px;
+    border: 1px solid;
+    border-radius: 50%;
+    text-align: center;
+    align-content: center;
+    background-color: white;
+}
+
+
+.sorteggiato {
+  background-color: hsl(0, 100%, 50%);
+  border: 1px solid #8a1111;
+  color: white;
+  opacity: 0.7;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: darkred;
+  text-align: center;
+}
+
+.tabellone {
+  margin-top: 4rem;
+}

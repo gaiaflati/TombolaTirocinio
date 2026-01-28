@@ -1,0 +1,13 @@
+<div class="tabellone">
+<h2 class="title">Tombola</h2>
+<div class="container">
+  @for (n of numbersArray(); track $index) {
+    <div
+      class="card"
+      [class.sorteggiato]="sorteggioService.numeriSorteggiati().includes(n)"
+    >
+      {{ n }}
+    </div>
+  }
+</div>
+</div>
